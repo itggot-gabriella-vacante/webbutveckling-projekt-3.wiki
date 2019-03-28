@@ -1,10 +1,11 @@
-###24/3
+###28/3
 Vad har jag gjort idag?
-
+* Meny
+* 
 Vad gick bra?
 
 Vad hade jag för problem?
-
+* Constant header dummade sig och jag behövde hjälp
 Vad ska jag göra nästa gång?
 
 
@@ -31,3 +32,8 @@ Vad gick bra?
 Vad hade jag för problem?
 
 Vad ska jag göra nästa gång?
+
+
+Vad blev jag stoltast över?
+Vad var svårast?
+Vilka förbättringar kan jag göra?
